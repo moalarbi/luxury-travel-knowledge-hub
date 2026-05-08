@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة السياحة الفاخرة ورحلات رجال الأعمال</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero-section">
+        <div class="container">
+            <h1>مكتبة السياحة الفاخرة ورحلات رجال الأعمال</h1>
+            <p>مرجع تفاعلي لفهم كيف تُبنى وتُسوّق تجارب السفر فائقة الفخامة للعملاء الأثرياء ورجال الأعمال.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="dashboard-overview">
+            <div class="dashboard-card">
+                <h3>إجمالي المصادر</h3>
+                <p id="total-resources">0</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>مصادر أساسية</h3>
+                <p id="essential-resources">0</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>مصادر مفضلة</h3>
+                <p id="favorite-resources">0</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>إجمالي الفئات</h3>
+                <p id="total-categories">0</p>
+            </div>
+        </section>
+
+        <section class="search-filter-section">
+            <input type="text" id="search-input" placeholder="ابحث في المصادر...">
+            <div id="category-filters" class="category-filters">
+                <!-- Category buttons will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <section id="source-cards-container" class="source-cards-container">
+            <!-- Interactive source cards will be loaded here by JavaScript -->
+        </section>
+
+        <section class="learning-path-section">
+            <h2>مسار التعلم</h2>
+            <div class="learning-path-steps">
+                <div class="step">
+                    <h3>المرحلة الأولى: فهم عالم الفخامة</h3>
+                    <p>استكشاف أساسيات صناعة الرفاهية، تعريف السفر الفاخر، وأهميته في الاقتصاد العالمي.</p>
+                </div>
+                <div class="step">
+                    <h3>المرحلة الثانية: فهم العميل الثري</h3>
+                    <p>تحليل سيكولوجية العملاء الأثرياء، دوافعهم، سلوكياتهم، وتوقعاتهم من الخدمات الفاخرة.</p>
+                </div>
+                <div class="step">
+                    <h3>المرحلة الثالثة: التسويق والبراندنج</h3>
+                    <p>تعلم استراتيجيات التسويق الفاخر، بناء العلامات التجارية الراقية، وكيفية خلق الرغبة العاطفية.</p>
+                </div>
+                <div class="step">
+                    <h3>المرحلة الرابعة: البيع واكتساب العملاء</h3>
+                    <p>فهم فن البيع للعملاء الأثرياء، استراتيجيات اكتساب العملاء، وبناء العلاقات طويلة الأمد.</p>
+                </div>
+                <div class="step">
+                    <h3>المرحلة الخامسة: بناء شركة Luxury Concierge أو Luxury Travel</h3>
+                    <p>خطوات عملية لتأسيس وإدارة شركة كونسيرج فاخرة أو وكالة سفر متخصصة في الرفاهية.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="notes-section">
+            <h2>ملاحظاتي الشخصية</h2>
+            <textarea id="general-notes" placeholder="اكتب ملاحظاتك العامة هنا..."></textarea>
+            <button id="save-notes-button">حفظ الملاحظات</button>
+        </section>
+
+        <section class="keywords-library-section">
+            <h2>مكتبة الكلمات المفتاحية</h2>
+            <div id="keywords-list" class="keywords-list">
+                <!-- Keywords will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Built as a personal knowledge hub for Ultra Luxury Travel & UHNW Client Strategy.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
